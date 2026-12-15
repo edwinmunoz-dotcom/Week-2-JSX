@@ -1,23 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Document setup: character encoding, mobile viewport, and browser tab title -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pricing Plans — HTML version</title>
+
+    <!-- Fonts: preconnect for faster loading, then import Inter weights 400–700 -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet: links this HTML markup to styles.css -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <!-- Page badge: floating pill pinned to the top-center of the viewport -->
     <p class="page-label"><strong>HTML version</strong> — static markup</p>
+
+    <!-- Pricing grid: horizontal row holding the pricing cards side by side -->
     <div class="cards-container">
+
+        <!-- Card 1: Hobby (Free) plan -->
         <div class="card">
+            <!-- Top group: stacks title, price, and feature list above the CTA -->
             <div class="card-top">
                 <h3 class="card-title">Hobby</h3>
                 <p class="card-price">
                     <span class="card-price-amount">Free</span>
                 </p>
+
+                <!-- Feature list: heading + checkmark items -->
                 <div class="card-content">
                     <p class="includes-text">Includes:</p>
                     <ul class="features-list">
@@ -36,15 +49,22 @@
                     </ul>
                 </div>
             </div>
+
+            <!-- CTA button: secondary (neutral) variant pinned to the bottom -->
             <button class="download-button secondary">Download</button>
         </div>
+
+        <!-- Card 2: Pro ($20/mo.) plan -->
         <div class="card">
+            <!-- Top group: stacks title, price + billing period, and feature list -->
             <div class="card-top">
                 <h3 class="card-title">Pro</h3>
                 <p class="card-price">
                     <span class="card-price-amount">$20</span>
                     <span class="card-price-period">/mo.</span>
                 </p>
+
+                <!-- Feature list: heading + checkmark items -->
                 <div class="card-content">
                     <p class="includes-text">Everything in Hobby, plus:</p>
                     <ul class="features-list">
@@ -67,8 +87,81 @@
                     </ul>
                 </div>
             </div>
+
+            <!-- CTA button: primary (dark) variant pinned to the bottom -->
             <button class="download-button primary">Get Pro</button>
         </div>
+
+        <!-- Card 3: Enterprise (Custom) plan -->
+        <div class="card">
+            <!-- Top group: stacks title, custom price label, and feature list -->
+            <div class="card-top">
+                <h3 class="card-title">Enterprise</h3>
+                <p class="card-price">
+                    <span class="card-price-amount">Custom</span>
+                </p>
+
+                <!-- Feature list: heading + checkmark items -->
+                <div class="card-content">
+                    <p class="includes-text">Everything in Pro, plus:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Dedicated support &amp; SLA
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            SSO &amp; SAML authentication
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Admin dashboard &amp; audit logs
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Custom billing &amp; volume discounts
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CTA button: secondary (neutral) variant pinned to the bottom -->
+            <button class="download-button secondary">Contact Sales</button>
+        </div>
+
+        <!-- Card 4: Custom plan -->
+        <div class="card">
+            <!-- Top group: stacks title, custom price label, and feature list -->
+            <div class="card-top">
+                <h3 class="card-title">Custom</h3>
+                <p class="card-price">
+                    <span class="card-price-amount">Custom</span>
+                </p>
+
+                <!-- Feature list: heading + checkmark items -->
+                <div class="card-content">
+                    <p class="includes-text">Everything in Pro, plus:</p>
+                    <ul class="features-list">
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Dedicated support &amp; SLA
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            SSO &amp; SAML authentication
+                        </li>
+                        <li>
+                            <span class="checkmark">✓</span>
+                            Admin dashboard &amp; audit logs
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CTA button: secondary (neutral) variant pinned to the bottom -->
+            <button class="download-button secondary">Contact Sales</button>
+        </div>
+
     </div>
 </body>
 </html>
